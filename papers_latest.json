@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-30",
-  "total_found": 348,
+  "date": "2026-12-04",
+  "total_found": 291,
   "by_source": {
     "alignment_forum": 10,
-    "apollo_research": 4,
-    "arxiv": 253,
+    "apollo_research": 5,
+    "arxiv": 195,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
@@ -17,16 +17,17 @@
   },
   "papers": [
     {
-      "title": "Notes on Take-Off Speeds and RSI",
-      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">I created these notes for use when I facilitate AI safety courses. I'm sharing these notes early because this issue is topical and I suspect it is better to make an imperfect version available early rather than a much more polished version available later.</span></i><br /><br /><i><span style=\"white-space: pre-wrap;\">Please note: some of this content was taken from </span></i><a href=\"https://www.lesswrong.com/posts/6qDn6H5XG5Hc6BJFe/additional-course-c",
-      "url": "https://www.alignmentforum.org/posts/ft9hzw82v7FRDKmpn/notes-on-take-off-speeds-and-rsi",
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "abstract": "<p><a href=\"https://arxiv.org/abs/2612.04323\" rel=\"noreferrer\"><span style=\"white-space: pre-wrap;\">arXiv</span></a><span style=\"white-space: pre-wrap;\"> | </span><a href=\"https://apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition\"><span style=\"white-space: pre-wrap;\">Apollo Blog</span></a><span style=\"white-space: pre-wrap;\"> | </span><a href=\"https://huggingface.co/collections/apollo-research/rl-dynamics\"><span style=\"white-space: pre-wrap;\">Data</span></a><span style=\"white-s",
+      "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
       "source": "alignment_forum",
       "source_tier": 3,
-      "score": 9,
+      "score": 10,
       "keywords_matched": [
         "alignment",
         "ai safety",
-        "emergent capabilities",
+        "interpretability",
+        "reward hacking",
         "evals",
         "frontier model",
         "autonomous"
@@ -89,6 +90,19 @@
       ]
     },
     {
+      "title": "Toward a science of RL dynamics",
+      "abstract": "<p><b><span style=\"white-space: pre-wrap;\">TL;DR</span></b><span style=\"white-space: pre-wrap;\">. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety</span><span class=\"footnote-reference\" id=\"fnrefc1dj9rfeiip\"><sup><a href=\"https://www.alignmentforum.org/feed.xml#fnc1dj9rfeiip\">[1]</a></sup></span><span style=\"white-space: pre-wrap;\"> to enable principled mitigations that remain robust for future RL training.</span><span class=\"footnote-reference\" id=\"fnref",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 6,
+      "keywords_matched": [
+        "alignment",
+        "ai safety",
+        "frontier model"
+      ]
+    },
+    {
       "title": "Delaying Internal Deployments Until After X Days of Safety Testing",
       "abstract": "<p><i><span style=\"white-space: pre-wrap;\">This post reflects my own takes, and not that of my employer's. </span></i></p><p><span style=\"white-space: pre-wrap;\">This is a simple idea: before a new model can be deployed internally, you must first test it for a minimum, fixed period.</span></p><p><span style=\"white-space: pre-wrap;\">You can adjust various axes of this proposal:</span></p><ol><li value=\"1\"><span style=\"white-space: pre-wrap;\">Duration of the wait: in calendar time, or until you fu",
       "url": "https://www.alignmentforum.org/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety",
@@ -115,6 +129,18 @@
       ]
     },
     {
+      "title": "How we measure alignment",
+      "abstract": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 5,
+      "keywords_matched": [
+        "alignment",
+        "evals"
+      ]
+    },
+    {
       "title": "I don’t expect superposition in transformer MLP neurons",
       "abstract": "<p><b><span style=\"white-space: pre-wrap;\">I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons.</span></b></p><p><span style=\"white-space: pre-wrap;\">By \"superposition-type compression\", I mean some way of storing extra features using the fact that you can have </span><span class=\"math-tex\"></span><span style=\"white-space: pre-wrap;\"> almost orthogo",
       "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
@@ -137,14 +163,14 @@
       ]
     },
     {
-      "title": "Ajeya: AI is dramatically accelerating AI research right now",
-      "abstract": "<blockquote><p><span style=\"white-space: pre-wrap;\">Earlier this week,&nbsp;</span><a href=\"https://x.com/theobearman/status/2117277210570604945\"><span style=\"white-space: pre-wrap;\">Anthropic stated in their S1</span></a><span style=\"white-space: pre-wrap;\">&nbsp;that they “may imminently meet” the threshold of “dramatically accelerated progress due to AI” as defined in their Responsible Scaling Policy. In&nbsp;</span><a href=\"https://www-cdn.anthropic.com/files/4zrzovbb/website/0bacdc8440ea96e",
-      "url": "https://www.alignmentforum.org/posts/8tL9f5HZxsTvn2LHp/ajeya-ai-is-dramatically-accelerating-ai-research-right-now",
-      "source": "alignment_forum",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "abstract": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "openai",
       "source_tier": 3,
       "score": 4,
       "keywords_matched": [
-        "alignment"
+        "red teaming"
       ]
     },
     {
@@ -230,6 +256,87 @@
       "type": "web_page"
     },
     {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "abstract": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "abstract": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "abstract": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "abstract": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "abstract": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "abstract": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "abstract": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "abstract": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
@@ -257,15 +364,6 @@
       "keywords_matched": []
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "abstract": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "abstract": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -284,108 +382,18 @@
       "keywords_matched": []
     },
     {
+      "title": "How Intentful uses dots to make more time for growth",
+      "abstract": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
       "title": "OpenAI and Cisco introduce Shirudo",
       "abstract": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
       "url": "https://openai.com/index/introducing-shirudo",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "abstract": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "abstract": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "abstract": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "abstract": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "abstract": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "abstract": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "abstract": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Deploying Daybreak Red",
-      "abstract": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "See PR scans in action",
-      "abstract": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Get started with Daybreak Blue",
-      "abstract": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Explore the Codex Security Plugin",
-      "abstract": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
@@ -532,9 +540,9 @@
       "type": "web_page"
     },
     {
-      "title": "Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·Try Watcher ·",
+      "title": "RL Dynamics: how AI models form their behaviors",
       "abstract": "",
-      "url": "https://watcher.apolloresearch.ai/",
+      "url": "https://www.apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition",
       "source": "apollo_research",
       "source_tier": 3,
       "score": 3,
