@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
-  "total_found": 291,
+  "date": "2026-12-07",
+  "total_found": 235,
   "by_source": {
     "alignment_forum": 10,
     "apollo_research": 5,
-    "arxiv": 195,
+    "arxiv": 159,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
@@ -12,7 +12,6 @@
     "lesswrong": 3,
     "metr": 11,
     "openai": 20,
-    "semantic_scholar": 20,
     "uk_dsit": 17
   },
   "papers": [
@@ -30,6 +29,20 @@
         "reward hacking",
         "evals",
         "frontier model",
+        "autonomous"
+      ]
+    },
+    {
+      "title": "My AGI safety research: 2026 review, ’27 plans",
+      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">Previous: </span></i><a href=\"https://www.lesswrong.com/posts/CF4Z9mQSfvi99A3BR/my-agi-safety-research-2025-review-26-plans\"><i><span style=\"white-space: pre-wrap;\">2025</span></i></a><i><span style=\"white-space: pre-wrap;\">, </span></i><a href=\"https://www.lesswrong.com/posts/2wHaCimHehsF36av3/my-agi-safety-research-2024-review-25-plans\"><i><span style=\"white-space: pre-wrap;\">2024</span></i></a><i><span style=\"white-space: pre-wrap;\">,</span></i><span",
+      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 7,
+      "keywords_matched": [
+        "alignment",
+        "interpretability",
+        "corrigibility",
         "autonomous"
       ]
     },
@@ -113,19 +126,6 @@
         "alignment",
         "evals",
         "frontier model"
-      ]
-    },
-    {
-      "title": "Where is all the AI safety research uplift?",
-      "abstract": "<p><span style=\"white-space: pre-wrap;\">(Thanks to </span><a href=\"https://www.lesswrong.com/users/goutham-nalagatla?mention=user\"><span style=\"white-space: pre-wrap;\">@Goutham Nalagatla</span></a><span style=\"white-space: pre-wrap;\"> for discussion and for sitting with me and talking about it while I wrote it.)</span></p><p><span style=\"white-space: pre-wrap;\">METR recently released a report estimating that Anthropic is getting an overall 1.7x acceleration in AI capability progress as a result ",
-      "url": "https://www.alignmentforum.org/posts/wPrpnfaNL5JP9i6KT/where-is-all-the-ai-safety-research-uplift",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 6,
-      "keywords_matched": [
-        "alignment",
-        "ai safety",
-        "autonomous"
       ]
     },
     {
@@ -256,6 +256,33 @@
       "type": "web_page"
     },
     {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "abstract": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "abstract": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "abstract": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "url": "https://openai.com/business/customer-stories/intuit",
@@ -302,7 +329,7 @@
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
-      "abstract": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "abstract": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "openai",
       "source_tier": 3,
@@ -364,36 +391,9 @@
       "keywords_matched": []
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "abstract": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "abstract": "",
       "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "abstract": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "abstract": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "url": "https://openai.com/index/introducing-shirudo",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
