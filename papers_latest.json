@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
-  "total_found": 235,
+  "date": "2026-12-11",
+  "total_found": 243,
   "by_source": {
     "alignment_forum": 10,
     "apollo_research": 5,
-    "arxiv": 159,
+    "arxiv": 167,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
@@ -15,6 +15,23 @@
     "uk_dsit": 17
   },
   "papers": [
+    {
+      "title": "The Stop AI Now (SAIN) Plan",
+      "abstract": "<p><i><b><span style=\"white-space: pre-wrap;\">This is a copy of my essay </span></b></i><a href=\"https://sain-plan.ai/\" rel=\"noreferrer\"><i><b><span style=\"white-space: pre-wrap;\">The SAIN Plan</span></b></i></a><i><b><span style=\"white-space: pre-wrap;\">.  I've also Tweeted about it </span></b></i><a href=\"https://x.com/DavidSKrueger/status/2130805498660413850\" rel=\"noreferrer\"><i><b><span style=\"white-space: pre-wrap;\">here</span></b></i></a><i><b><span style=\"white-space: pre-wrap;\">.</span><",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 10,
+      "keywords_matched": [
+        "alignment",
+        "ai safety",
+        "interpretability",
+        "existential risk",
+        "dangerous capabilities",
+        "evals",
+        "agentic"
+      ]
+    },
     {
       "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
       "abstract": "<p><a href=\"https://arxiv.org/abs/2612.04323\" rel=\"noreferrer\"><span style=\"white-space: pre-wrap;\">arXiv</span></a><span style=\"white-space: pre-wrap;\"> | </span><a href=\"https://apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition\"><span style=\"white-space: pre-wrap;\">Apollo Blog</span></a><span style=\"white-space: pre-wrap;\"> | </span><a href=\"https://huggingface.co/collections/apollo-research/rl-dynamics\"><span style=\"white-space: pre-wrap;\">Data</span></a><span style=\"white-s",
@@ -89,20 +106,6 @@
       ]
     },
     {
-      "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">We want to get this post out quickly given the urgency of the topic. It’s possible that there are some errors in the modeling, but we think it’s very unlikely that they undermine the high level conclusions. We would love to be corrected on any mistakes we made.</span></i></p><p><a href=\"https://blog.aifutures.org/i/224227629/metrs-estimates-imply-that-progress-is-currently-sped-up-by-17x-due-to-ai\"><span style=\"white-space: pre-wrap;\">METR recently esti",
-      "url": "https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 7,
-      "keywords_matched": [
-        "alignment",
-        "robustness",
-        "frontier model",
-        "autonomous"
-      ]
-    },
-    {
       "title": "Toward a science of RL dynamics",
       "abstract": "<p><b><span style=\"white-space: pre-wrap;\">TL;DR</span></b><span style=\"white-space: pre-wrap;\">. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety</span><span class=\"footnote-reference\" id=\"fnrefc1dj9rfeiip\"><sup><a href=\"https://www.alignmentforum.org/feed.xml#fnc1dj9rfeiip\">[1]</a></sup></span><span style=\"white-space: pre-wrap;\"> to enable principled mitigations that remain robust for future RL training.</span><span class=\"footnote-reference\" id=\"fnref",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
@@ -160,39 +163,6 @@
       "score": 4,
       "keywords_matched": [
         "alignment"
-      ]
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "abstract": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 4,
-      "keywords_matched": [
-        "red teaming"
-      ]
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "abstract": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 4,
-      "keywords_matched": [
-        "agentic"
-      ]
-    },
-    {
-      "title": "People must remain in control of the future",
-      "abstract": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 4,
-      "keywords_matched": [
-        "ai safety"
       ]
     },
     {
@@ -254,6 +224,96 @@
         "alignment"
       ],
       "type": "web_page"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "abstract": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "abstract": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "abstract": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "abstract": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "abstract": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "abstract": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "abstract": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "abstract": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "abstract": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "abstract": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -331,69 +391,6 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "abstract": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "abstract": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "abstract": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "abstract": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "abstract": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "abstract": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "abstract": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "abstract": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
