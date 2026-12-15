@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
-  "total_found": 243,
+  "date": "2026-12-15",
+  "total_found": 234,
   "by_source": {
     "alignment_forum": 10,
-    "apollo_research": 5,
-    "arxiv": 167,
+    "apollo_research": 7,
+    "arxiv": 156,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
@@ -15,6 +15,25 @@
     "uk_dsit": 17
   },
   "papers": [
+    {
+      "title": "Ambitious mechanistic estimation",
+      "abstract": "<p>This document lays out ARC's approach to <em>indefinitely scalable alignment</em>: how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system.<sup><a href=\"https://www.alignmentforum.org/feed.xml#fn1\">[1]</a></sup> Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This work is an attempt to describe this entire picture in detail.<sup><a href=\"ht",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 12,
+      "keywords_matched": [
+        "alignment",
+        "ai safety",
+        "interpretability",
+        "mechanistic",
+        "scalable oversight",
+        "corrigibility",
+        "deceptive alignment",
+        "frontier model",
+        "autonomous"
+      ]
+    },
     {
       "title": "The Stop AI Now (SAIN) Plan",
       "abstract": "<p><i><b><span style=\"white-space: pre-wrap;\">This is a copy of my essay </span></b></i><a href=\"https://sain-plan.ai/\" rel=\"noreferrer\"><i><b><span style=\"white-space: pre-wrap;\">The SAIN Plan</span></b></i></a><i><b><span style=\"white-space: pre-wrap;\">.  I've also Tweeted about it </span></b></i><a href=\"https://x.com/DavidSKrueger/status/2130805498660413850\" rel=\"noreferrer\"><i><b><span style=\"white-space: pre-wrap;\">here</span></b></i></a><i><b><span style=\"white-space: pre-wrap;\">.</span><",
@@ -44,6 +63,22 @@
         "ai safety",
         "interpretability",
         "reward hacking",
+        "evals",
+        "frontier model",
+        "autonomous"
+      ]
+    },
+    {
+      "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "abstract": "<p><span style=\"white-space: pre-wrap;\">See also: </span><a href=\"https://www.apolloresearch.ai/blog/scheming-assessments\"><span style=\"white-space: pre-wrap;\">https://www.apolloresearch.ai/blog/scheming-assessments</span></a></p><h1><span style=\"white-space: pre-wrap;\">Summary</span></h1><p><span style=\"white-space: pre-wrap;\">In this post, we describe</span></p><ol><li value=\"1\"><b><span style=\"white-space: pre-wrap;\">Scheming assessments,</span></b><span style=\"white-space: pre-wrap;\"> which ",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 9,
+      "keywords_matched": [
+        "alignment",
+        "reward hacking",
+        "red teaming",
         "evals",
         "frontier model",
         "autonomous"
@@ -92,20 +127,6 @@
       ]
     },
     {
-      "title": "How I'm thinking about different types of automated alignment",
-      "abstract": "<p><span style=\"white-space: pre-wrap;\">I used to think of \"automating alignment\" as a natural category. But when I tried to think through the strategic implications, I realised that it depends a lot on the type of work. I'm now thinking of it in three buckets:</span></p><ol><li value=\"1\"><b><span style=\"white-space: pre-wrap;\">Empirical alignment research</span></b><span style=\"white-space: pre-wrap;\">: design and execution of alignment-relevant experiments (for a given notion of what we’re aim",
-      "url": "https://www.alignmentforum.org/posts/NFkj9J2BBLSjNuH5G/how-i-m-thinking-about-different-types-of-automated",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 7,
-      "keywords_matched": [
-        "alignment",
-        "rlaif",
-        "existential risk",
-        "evals"
-      ]
-    },
-    {
       "title": "Toward a science of RL dynamics",
       "abstract": "<p><b><span style=\"white-space: pre-wrap;\">TL;DR</span></b><span style=\"white-space: pre-wrap;\">. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety</span><span class=\"footnote-reference\" id=\"fnrefc1dj9rfeiip\"><sup><a href=\"https://www.alignmentforum.org/feed.xml#fnc1dj9rfeiip\">[1]</a></sup></span><span style=\"white-space: pre-wrap;\"> to enable principled mitigations that remain robust for future RL training.</span><span class=\"footnote-reference\" id=\"fnref",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
@@ -116,31 +137,6 @@
         "alignment",
         "ai safety",
         "frontier model"
-      ]
-    },
-    {
-      "title": "Delaying Internal Deployments Until After X Days of Safety Testing",
-      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">This post reflects my own takes, and not that of my employer's. </span></i></p><p><span style=\"white-space: pre-wrap;\">This is a simple idea: before a new model can be deployed internally, you must first test it for a minimum, fixed period.</span></p><p><span style=\"white-space: pre-wrap;\">You can adjust various axes of this proposal:</span></p><ol><li value=\"1\"><span style=\"white-space: pre-wrap;\">Duration of the wait: in calendar time, or until you fu",
-      "url": "https://www.alignmentforum.org/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 6,
-      "keywords_matched": [
-        "alignment",
-        "evals",
-        "frontier model"
-      ]
-    },
-    {
-      "title": "How we measure alignment",
-      "abstract": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 5,
-      "keywords_matched": [
-        "alignment",
-        "evals"
       ]
     },
     {
@@ -224,6 +220,87 @@
         "alignment"
       ],
       "type": "web_page"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "abstract": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Meet Skydive",
+      "abstract": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "abstract": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Is insurance the answer?",
+      "abstract": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "abstract": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "abstract": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "abstract": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "abstract": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
     },
     {
       "title": "Investing in San Francisco",
@@ -319,78 +396,6 @@
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "abstract": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "abstract": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "abstract": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "abstract": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "abstract": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "abstract": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "abstract": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
