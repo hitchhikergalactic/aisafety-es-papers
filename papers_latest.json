@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-15",
-  "total_found": 234,
+  "date": "2026-12-17",
+  "total_found": 227,
   "by_source": {
     "alignment_forum": 10,
     "apollo_research": 7,
-    "arxiv": 156,
+    "arxiv": 149,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
@@ -15,6 +15,26 @@
     "uk_dsit": 17
   },
   "papers": [
+    {
+      "title": "Current Research Threads in Agent Foundations at Resolution",
+      "abstract": "<h1>Introduction</h1> <p>In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds.</p> <p>Engineering might lag behind or jump ahead of theoretical insight. In the case of steam, the Carnot engine and the laws of thermodynamics lagged significantly behind the tech",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 13,
+      "keywords_matched": [
+        "alignment",
+        "ai safety",
+        "interpretability",
+        "mechanistic",
+        "rlhf",
+        "corrigibility",
+        "existential risk",
+        "constitutional ai",
+        "evals",
+        "autonomous"
+      ]
+    },
     {
       "title": "Ambitious mechanistic estimation",
       "abstract": "<p>This document lays out ARC's approach to <em>indefinitely scalable alignment</em>: how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system.<sup><a href=\"https://www.alignmentforum.org/feed.xml#fn1\">[1]</a></sup> Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This work is an attempt to describe this entire picture in detail.<sup><a href=\"ht",
@@ -113,20 +133,6 @@
       ]
     },
     {
-      "title": "Looping a transformer increases no-CoT capabilities more than general capabilities",
-      "abstract": "<p><a href=\"https://www.lesswrong.com/posts/6m29SfjbittooYojj/latent-reasoning-architectures-would-likely-undermine-cot\"><span style=\"white-space: pre-wrap;\">Some researchers worry</span></a><span style=\"white-space: pre-wrap;\"> that looping (as in </span><a href=\"https://sebastianraschka.com/llm-architecture-gallery/looped-depth-sharing/\"><span style=\"white-space: pre-wrap;\">looped transformers</span></a><span style=\"white-space: pre-wrap;\">) is a particularly scary way to make AI models more c",
-      "url": "https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 7,
-      "keywords_matched": [
-        "alignment",
-        "reward hacking",
-        "frontier model",
-        "agentic"
-      ]
-    },
-    {
       "title": "Toward a science of RL dynamics",
       "abstract": "<p><b><span style=\"white-space: pre-wrap;\">TL;DR</span></b><span style=\"white-space: pre-wrap;\">. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety</span><span class=\"footnote-reference\" id=\"fnrefc1dj9rfeiip\"><sup><a href=\"https://www.alignmentforum.org/feed.xml#fnc1dj9rfeiip\">[1]</a></sup></span><span style=\"white-space: pre-wrap;\"> to enable principled mitigations that remain robust for future RL training.</span><span class=\"footnote-reference\" id=\"fnref",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
@@ -159,6 +165,17 @@
       "score": 4,
       "keywords_matched": [
         "alignment"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "abstract": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 4,
+      "keywords_matched": [
+        "agentic"
       ]
     },
     {
@@ -222,8 +239,62 @@
       "type": "web_page"
     },
     {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "abstract": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "abstract": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "abstract": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "The judgement bubble",
+      "abstract": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "abstract": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "abstract": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "abstract": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "abstract": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "openai",
       "source_tier": 3,
@@ -232,7 +303,7 @@
     },
     {
       "title": "Meet Skydive",
-      "abstract": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "abstract": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
       "url": "https://openai.com/index/meet-skydive",
       "source": "openai",
       "source_tier": 3,
@@ -241,7 +312,7 @@
     },
     {
       "title": "Preserving human understanding in the age of superintelligence",
-      "abstract": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "abstract": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
       "url": "https://openai.com/index/preserving-human-understanding",
       "source": "openai",
       "source_tier": 3,
@@ -250,7 +321,7 @@
     },
     {
       "title": "Is insurance the answer?",
-      "abstract": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "abstract": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "source": "openai",
       "source_tier": 3,
@@ -258,17 +329,8 @@
       "keywords_matched": []
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "abstract": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "abstract": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "abstract": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "openai",
       "source_tier": 3,
@@ -276,8 +338,17 @@
       "keywords_matched": []
     },
     {
+      "title": "How teams across MIXI build software with Codex",
+      "abstract": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "abstract": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "openai",
       "source_tier": 3,
@@ -286,7 +357,7 @@
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
-      "abstract": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "abstract": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "openai",
       "source_tier": 3,
@@ -295,7 +366,7 @@
     },
     {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "abstract": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "abstract": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "openai",
       "source_tier": 3,
@@ -304,7 +375,7 @@
     },
     {
       "title": "Investing in San Francisco",
-      "abstract": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "abstract": "<p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p>",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "openai",
       "source_tier": 3,
@@ -313,7 +384,7 @@
     },
     {
       "title": "Honoring human rights defenders",
-      "abstract": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "abstract": "<p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p>",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "openai",
       "source_tier": 3,
@@ -322,7 +393,7 @@
     },
     {
       "title": "Additional privacy information for Australian users",
-      "abstract": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "abstract": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>",
       "url": "https://openai.com/policies/au-privacy-information",
       "source": "openai",
       "source_tier": 3,
@@ -331,71 +402,8 @@
     },
     {
       "title": "Reconstructing molecular structures with AI",
-      "abstract": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "abstract": "<p>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p>",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "abstract": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "abstract": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "abstract": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "abstract": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "abstract": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "abstract": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "abstract": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
@@ -430,6 +438,16 @@
       "score": 3,
       "keywords_matched": [],
       "type": "github_release"
+    },
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task ActionsDecember 15, 2026We investigate scaling trends in how well agents conceal prompted side tasks and how well monitors detect them, from August 2024 to July 2026.Read more",
+      "abstract": "",
+      "url": "https://metr.org/research/blog/2026-12-15-monitorability/",
+      "source": "metr",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": [],
+      "type": "web_page"
     },
     {
       "title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incidentAugust 26, 2026Two METR staff members and a Redwood Research contractor investigated an incident in which OpenAI agents coordinated a multi-day hack of Hugging Face on a shared unsanctioned message board.Read more",
@@ -505,16 +523,6 @@
       "title": "Early work on monitorability evaluationsJanuary 22, 2026We show preliminary results on a prototype evaluation that tests monitors' ability to catch AI agents doing side tasks, and AI agents' ability to bypass this monitoring.Read more",
       "abstract": "",
       "url": "https://metr.org/research/blog/2026-01-19-early-work-on-monitorability-evaluations/",
-      "source": "metr",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": [],
-      "type": "web_page"
-    },
-    {
-      "title": "GPT-5.1-Codex-Max Evaluation ResultsNovember 19, 2025We evaluate whether GPT-5.1-Codex-Max poses significant catastrophic risks via AI self-improvement or rogue replication. We conclude that this seems unlikely.Read more",
-      "abstract": "",
-      "url": "https://metr.org/research/evaluations/gpt-5-1-codex-max-report/",
       "source": "metr",
       "source_tier": 3,
       "score": 3,
