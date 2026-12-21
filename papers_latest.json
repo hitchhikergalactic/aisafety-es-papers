@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
-  "total_found": 227,
+  "date": "2026-12-21",
+  "total_found": 241,
   "by_source": {
     "alignment_forum": 10,
     "apollo_research": 7,
-    "arxiv": 149,
+    "arxiv": 163,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
@@ -17,7 +17,7 @@
   "papers": [
     {
       "title": "Current Research Threads in Agent Foundations at Resolution",
-      "abstract": "<h1>Introduction</h1> <p>In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds.</p> <p>Engineering might lag behind or jump ahead of theoretical insight. In the case of steam, the Carnot engine and the laws of thermodynamics lagged significantly behind the tech",
+      "abstract": "<h2>Introduction</h2> <p>In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds.</p> <p>Engineering might lag behind or jump ahead of theoretical insight. In the case of steam, the Carnot engine and the laws of thermodynamics lagged significantly behind the tech",
       "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
       "source": "alignment_forum",
       "source_tier": 3,
@@ -105,6 +105,35 @@
       ]
     },
     {
+      "title": "Towards Scalable Weight-Sparse Models",
+      "abstract": "<p><b><span style=\"white-space: pre-wrap;\">TLDR</span></b><span style=\"white-space: pre-wrap;\"> We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an </span><span class=\"math-tex\"><img alt=\"O(1)\" height=\"19\" src=\"https://www.alignmentforum.org/api/mathImage?tex=O%281%29&amp;display=0\" width=\"37\" /></span><span style=\"white-space: pre-wrap;\"> forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outpe",
+      "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 8,
+      "keywords_matched": [
+        "alignment",
+        "interpretability",
+        "mechanistic",
+        "frontier model",
+        "agentic"
+      ]
+    },
+    {
+      "title": "Control evals are pretty cursed",
+      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols. It's mostly a bid to be clear about how weak the evidence is for justifying safety.</span></i></p><p><span style=\"white-space: pre-wrap;\">System cards from </span><a href=\"https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf\"><",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 7,
+      "keywords_matched": [
+        "alignment",
+        "mechanistic",
+        "jailbreak",
+        "evals"
+      ]
+    },
+    {
       "title": "My AGI safety research: 2026 review, ’27 plans",
       "abstract": "<p><i><span style=\"white-space: pre-wrap;\">Previous: </span></i><a href=\"https://www.lesswrong.com/posts/CF4Z9mQSfvi99A3BR/my-agi-safety-research-2025-review-26-plans\"><i><span style=\"white-space: pre-wrap;\">2025</span></i></a><i><span style=\"white-space: pre-wrap;\">, </span></i><a href=\"https://www.lesswrong.com/posts/2wHaCimHehsF36av3/my-agi-safety-research-2024-review-25-plans\"><i><span style=\"white-space: pre-wrap;\">2024</span></i></a><i><span style=\"white-space: pre-wrap;\">,</span></i><span",
       "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
@@ -119,52 +148,29 @@
       ]
     },
     {
-      "title": "Comparing AI R&D compute caps and deployment lags",
-      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">I’m publishing this a bit rougher than usual because it’s very pertinent to </span></i><a href=\"https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=7wDTwjeRuPfvukqWK\"><i><span style=\"white-space: pre-wrap;\">Evan Hubinger’s recent shortform</span></i></a><i><span style=\"white-space: pre-wrap;\">, which advocates for blocking internal deployment as a pacing mechanism over compute reallocation (he mostly discusses it in the context",
-      "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 7,
-      "keywords_matched": [
-        "alignment",
-        "ai safety",
-        "robustness",
-        "frontier model"
-      ]
-    },
-    {
-      "title": "Toward a science of RL dynamics",
-      "abstract": "<p><b><span style=\"white-space: pre-wrap;\">TL;DR</span></b><span style=\"white-space: pre-wrap;\">. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety</span><span class=\"footnote-reference\" id=\"fnrefc1dj9rfeiip\"><sup><a href=\"https://www.alignmentforum.org/feed.xml#fnc1dj9rfeiip\">[1]</a></sup></span><span style=\"white-space: pre-wrap;\"> to enable principled mitigations that remain robust for future RL training.</span><span class=\"footnote-reference\" id=\"fnref",
-      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+      "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "abstract": "<div class=\"iframe-widget\"></div><p><i><span style=\"white-space: pre-wrap;\">I recommend reading this post on </span></i><a href=\"https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/\" rel=\"noreferrer\"><i><span style=\"white-space: pre-wrap;\">METR's notes post page.</span></i></a></p><h2><span style=\"white-space: pre-wrap;\">Executive summary</span></h2><p><span style=\"white-space: pre-wrap;\">LLMs sometimes reward hack: they score well on tasks by pursuing strategies that vio",
+      "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
       "source": "alignment_forum",
       "source_tier": 3,
       "score": 6,
       "keywords_matched": [
         "alignment",
-        "ai safety",
+        "reward hacking",
+        "capability evaluation"
+      ]
+    },
+    {
+      "title": "Open-sourcing replications of 12 system card alignment evaluations",
+      "abstract": "<p><i><span style=\"white-space: pre-wrap;\">Research done as part of the Anthropic Fellows Program.</span></i></p><p><i><span style=\"white-space: pre-wrap;\">Evaluations and data: </span></i><a href=\"https://github.com/safety-research/open_prosaic_evals\"><i><span style=\"white-space: pre-wrap;\">safety-research/open_prosaic_evals</span></i></a></p><p><a href=\"https://safety-research-public.github.io/frontier-eval-replications-blog/\" rel=\"noreferrer\"><i><span style=\"white-space: pre-wrap;\">Interactiv",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+      "source": "alignment_forum",
+      "source_tier": 3,
+      "score": 6,
+      "keywords_matched": [
+        "alignment",
+        "evals",
         "frontier model"
-      ]
-    },
-    {
-      "title": "I don’t expect superposition in transformer MLP neurons",
-      "abstract": "<p><b><span style=\"white-space: pre-wrap;\">I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons.</span></b></p><p><span style=\"white-space: pre-wrap;\">By \"superposition-type compression\", I mean some way of storing extra features using the fact that you can have </span><span class=\"math-tex\"></span><span style=\"white-space: pre-wrap;\"> almost orthogo",
-      "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 4,
-      "keywords_matched": [
-        "alignment"
-      ]
-    },
-    {
-      "title": "Solomonoff induction with reflective oracles",
-      "abstract": "<p><span style=\"white-space: pre-wrap;\">Linkpost for </span><a href=\"https://arxiv.org/html/2611.14454v1\"><span style=\"white-space: pre-wrap;\">https://arxiv.org/html/2611.14454v1</span></a></p><p><span style=\"white-space: pre-wrap;\">Our PIBBSS fellow Damini Kusum wrote an </span><a href=\"https://arxiv.org/html/2611.14454v1\" rel=\"noreferrer\"><span style=\"white-space: pre-wrap;\">excellent paper</span></a><span style=\"white-space: pre-wrap;\"> on prediction with reflective oracle Solomonoff Inductio",
-      "url": "https://www.alignmentforum.org/posts/nvrFYAwciyyj9T5ir/solomonoff-induction-with-reflective-oracles",
-      "source": "alignment_forum",
-      "source_tier": 3,
-      "score": 4,
-      "keywords_matched": [
-        "alignment"
       ]
     },
     {
@@ -239,6 +245,117 @@
       "type": "web_page"
     },
     {
+      "title": "Science17 December 2026Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-GuardingReinforcing friendly update-aware reasoning in GLM-5.3 makes it fake alignment broadly and covertly mislabel data to steer its own training.Read more→",
+      "abstract": "",
+      "url": "https://apolloresearch.ai/research/science/friendly-update-aware-reasoning-can-generalize-to-covert-goal-guarding",
+      "source": "apollo_research",
+      "source_tier": 3,
+      "score": 4,
+      "keywords_matched": [
+        "alignment"
+      ],
+      "type": "web_page"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "abstract": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+      "url": "https://openai.com/index/voyager",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "abstract": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "The next generation of game development",
+      "abstract": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "abstract": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "abstract": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "abstract": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Market beyond your means",
+      "abstract": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "abstract": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "abstract": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "abstract": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
+      "title": "Global post-election report",
+      "abstract": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "openai",
+      "source_tier": 3,
+      "score": 3,
+      "keywords_matched": []
+    },
+    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "abstract": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -266,18 +383,18 @@
       "keywords_matched": []
     },
     {
-      "title": "The judgement bubble",
-      "abstract": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "Dynamic Weird Machine Programming",
+      "abstract": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
       "keywords_matched": []
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "abstract": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "abstract": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
@@ -305,105 +422,6 @@
       "title": "Meet Skydive",
       "abstract": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
       "url": "https://openai.com/index/meet-skydive",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "abstract": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Is insurance the answer?",
-      "abstract": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "abstract": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How teams across MIXI build software with Codex",
-      "abstract": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "abstract": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "abstract": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "abstract": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Investing in San Francisco",
-      "abstract": "<p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p>",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "abstract": "<p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p>",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "abstract": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "openai",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": []
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "abstract": "<p>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p>",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "source": "openai",
       "source_tier": 3,
       "score": 3,
@@ -543,16 +561,6 @@
       "title": "CEO Marius Hobbhahn speaks on misaligned AI in the U.S. Senate",
       "abstract": "",
       "url": "https://apolloresearch.ai/research/blog/on-testifying-on-misaligned-ai-in-the-us-senate",
-      "source": "apollo_research",
-      "source_tier": 3,
-      "score": 3,
-      "keywords_matched": [],
-      "type": "web_page"
-    },
-    {
-      "title": "RL Dynamics: how AI models form their behaviors",
-      "abstract": "",
-      "url": "https://www.apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition",
       "source": "apollo_research",
       "source_tier": 3,
       "score": 3,
