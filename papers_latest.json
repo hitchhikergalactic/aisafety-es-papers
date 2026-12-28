@@ -1,10 +1,9 @@
 {
-  "date": "2026-12-24",
-  "total_found": 271,
+  "date": "2026-12-28",
+  "total_found": 78,
   "by_source": {
     "alignment_forum": 10,
     "apollo_research": 7,
-    "arxiv": 193,
     "github_EleutherAI": 3,
     "github_METR": 3,
     "github_deepseek-ai": 1,
